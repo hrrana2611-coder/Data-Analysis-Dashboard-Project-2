@@ -19,8 +19,6 @@ An interactive Excel dashboard that analyses 50,000 airline customer trip bookin
 
 - **File:** [[Customer Trip Booking.xlsx](https://github.com/hrrana2611-coder/Data-Analysis-Dashboard-Project-2/blob/main/Customer%20Trip%20Booking.xlsx)]
 - **Records:** 50,000 bookings, 18 columns
-- **Sheets:** `Customer Trip Booking` (data), `Pivot Tables` (analysis), `Chart` (dashboard)
-- **Key columns:** sales channel, trip type, purchase lead, length of stay, flight day, route, booking origin, add-on choices, flight duration, booking completion
 
 ---
 
